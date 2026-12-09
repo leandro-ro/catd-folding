@@ -1,0 +1,93 @@
+Cycle: Tom/Jerry-384; backend: gpu; run: 20261206T130206Z
+rustc 1.94.1 (e408947bf 2026-03-25)
+CUDA logical device 0
+Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196
+NVML metadata unavailable. Loaded NVIDIA module and selected GPU follow.
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026
+GCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+Model: 		 NVIDIA L40S
+Video BIOS: 	 95.02.66.00.02
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+GPU Firmware: 	 580.178.04
+GPU Excluded:	 No
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 11.29s
+     Running benches/auth_dict_mdoc.rs (target/release/deps/auth_dict_mdoc-45e425af8da64602)
+minimal mdoc: one 32-byte identifier, 16-byte salt, SHA-256 item digest, P-384 device key and ES384 issuerAuth
+minimal mdoc: issuerSignedItemBytes=119, MSO=383, Sig_structure=409, issuerAuth=496 bytes; compression blocks: item=2 (SHA-256), signature=4 (SHA-384), total=6
+Tom/Jerry-384 (mdoc)
+Prover execution: CUDA device 0, 24 CPU workers; setup, holder and client operations remain on CPU
+Benchmarking auth-dict-384/mdoc/gpu/server/d16-n256/write
+Benchmarking auth-dict-384/mdoc/gpu/server/d16-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict-384/mdoc/gpu/server/d16-n256/write: Collecting 100 samples in estimated 20.314 s (200 iterations)
+Benchmarking auth-dict-384/mdoc/gpu/server/d16-n256/write: Analyzing
+auth-dict-384/mdoc/gpu/server/d16-n256/write
+                        time:   [96.061 ms 96.322 ms 96.577 ms]
+
+
+CATD (minimal mdoc credential): depth 16, capacity 65535 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=316474, auxiliary variables=315524, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                          345372       356185        10375       524288
+  nova augmentation               10813        10813        10375             
+  room under the 2^19 domain: 168103, over the 2^18 domain by: 94041
+
+artifact sizes                        raw         zlib
+  head proof                      18022        17184
+  lookup proof (present)           1428         1065
+
+Benchmarking auth-dict-384/mdoc/gpu/holder/d16/write_request
+Benchmarking auth-dict-384/mdoc/gpu/holder/d16/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict-384/mdoc/gpu/holder/d16/write_request: Collecting 100 samples in estimated 7.5410 s (10k iterations)
+Benchmarking auth-dict-384/mdoc/gpu/holder/d16/write_request: Analyzing
+auth-dict-384/mdoc/gpu/holder/d16/write_request
+                        time:   [746.62 µs 746.79 µs 746.98 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low mild
+  9 (9.00%) high mild
+
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/publish_checkpoint
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/publish_checkpoint: Collecting 100 samples in estimated 602.90 s (200 iterations)
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/publish_checkpoint: Analyzing
+auth-dict-384/mdoc/gpu/server/d16/publish_checkpoint
+                        time:   [2.8443 s 2.8590 s 2.8731 s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+
+CPU verified checkpoint covering 487 writes
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/verify_head
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/verify_head: Collecting 100 samples in estimated 162.62 s (200 iterations)
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/verify_head: Analyzing
+auth-dict-384/mdoc/gpu/client/d16/verify_head
+                        time:   [814.81 ms 816.33 ms 817.87 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/lookup_verify
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/lookup_verify: Collecting 100 samples in estimated 5.9540 s (10k iterations)
+Benchmarking auth-dict-384/mdoc/gpu/client/d16/lookup_verify: Analyzing
+auth-dict-384/mdoc/gpu/client/d16/lookup_verify
+                        time:   [589.57 µs 589.67 µs 589.76 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/deployment
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/deployment: Collecting 100 samples in estimated 2006.5 s (200 iterations)
+Benchmarking auth-dict-384/mdoc/gpu/server/d16/deployment: Analyzing
+auth-dict-384/mdoc/gpu/server/d16/deployment
+                        time:   [9.8502 s 9.8603 s 9.8706 s]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+

@@ -1,0 +1,10 @@
+[package]
+name = "tom-jerry-gpu"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Optional CUDA MSM backend for the Tom-256/Jerry-256 curve cycle"
+links = "tom_jerry_gpu"
+
+[build-dependencies]
+cc = "1"

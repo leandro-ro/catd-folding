@@ -1,0 +1,457 @@
+Cycle: Tom/Jerry-384; backend: gpu; run: 20261206T130206Z
+rustc 1.94.1 (e408947bf 2026-03-25)
+CUDA logical device 0
+Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196
+NVML metadata unavailable. Loaded NVIDIA module and selected GPU follow.
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026
+GCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+Model: 		 NVIDIA L40S
+Video BIOS: 	 95.02.66.00.02
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+GPU Firmware: 	 580.178.04
+GPU Excluded:	 No
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.24
+   Compiling version_check v0.9.5
+   Compiling cfg-if v1.0.4
+   Compiling libc v0.2.189
+   Compiling typenum v1.20.1
+   Compiling serde v1.0.229
+   Compiling autocfg v1.5.1
+   Compiling serde_core v1.0.229
+   Compiling syn v1.0.109
+   Compiling zerocopy v0.8.56
+   Compiling subtle v2.6.1
+   Compiling thiserror v1.0.69
+   Compiling const-oid v0.9.6
+   Compiling memchr v2.8.3
+   Compiling libm v0.2.16
+   Compiling smallvec v1.16.1
+   Compiling once_cell v1.21.4
+   Compiling minimal-lexical v0.2.1
+   Compiling slab v0.4.12
+   Compiling ciborium-io v0.2.2
+   Compiling range-traits v0.3.2
+   Compiling cpufeatures v0.2.17
+   Compiling base64ct v1.8.3
+   Compiling cc-traits v2.0.0
+   Compiling indoc v2.0.7
+   Compiling hex_fmt v0.3.0
+   Compiling byteorder v1.5.0
+   Compiling lexical-util v1.0.7
+   Compiling generic-array v0.14.9
+   Compiling proc-macro-error-attr v1.0.4
+   Compiling proc-macro-error v1.0.4
+   Compiling utf8-decode v1.0.1
+   Compiling btree-slab v0.6.1
+   Compiling radium v0.7.0
+   Compiling num-traits v0.2.19
+   Compiling num-bigint v0.3.3
+   Compiling tap v1.0.1
+   Compiling funty v2.0.0
+   Compiling spin v0.9.9
+   Compiling ahash v0.7.8
+   Compiling pem-rfc7468 v0.7.0
+   Compiling flagset v0.4.7
+   Compiling wyz v0.5.1
+   Compiling nom v7.1.3
+   Compiling lazy_static v1.5.0
+   Compiling indexmap v1.9.3
+   Compiling iana-time-zone v0.1.65
+   Compiling ryu_floating_decimal v0.1.0
+   Compiling ryu-js v0.2.2
+   Compiling contextual v0.1.6
+   Compiling equivalent v1.0.2
+   Compiling hashbrown v0.17.1
+   Compiling im v15.1.0
+   Compiling decoded-char v0.1.1
+   Compiling raw-btree v0.3.3
+   Compiling replace_with v0.1.8
+   Compiling base16ct v0.2.0
+   Compiling bitvec v1.1.1
+   Compiling ahash v0.8.12
+   Compiling pin-project-lite v0.2.17
+   Compiling stable_deref_trait v1.2.1
+   Compiling pretty_dtoa v0.3.0
+   Compiling lexical-parse-integer v1.0.6
+   Compiling lexical-write-integer v1.0.6
+   Compiling syn v2.0.119
+   Compiling syn v3.0.3
+   Compiling bitmaps v2.1.0
+   Compiling static_assertions v1.1.0
+   Compiling futures-sink v0.3.34
+   Compiling futures-core v0.3.34
+   Compiling crunchy v0.2.4
+   Compiling futures-io v0.3.34
+   Compiling futures-task v0.3.34
+   Compiling opaque-debug v0.3.1
+   Compiling futures-channel v0.3.34
+   Compiling num-integer v0.1.47
+   Compiling lexical-parse-float v1.0.6
+   Compiling crossbeam-utils v0.8.22
+   Compiling lexical-write-float v1.0.6
+   Compiling log v0.4.33
+   Compiling crypto-common v0.1.6
+   Compiling block-buffer v0.10.4
+   Compiling getrandom v0.2.17
+   Compiling zmij v1.0.23
+   Compiling digest v0.10.7
+   Compiling mime v0.3.17
+   Compiling crossbeam-epoch v0.9.20
+   Compiling num-bigint v0.4.8
+   Compiling tiny-keccak v2.0.2
+   Compiling permutohedron v0.2.4
+   Compiling rand_core v0.6.4
+   Compiling sha2 v0.10.9
+   Compiling fixed-hash v0.7.0
+   Compiling crossbeam-deque v0.8.7
+   Compiling serde_json v1.0.151
+   Compiling either v1.17.0
+   Compiling lexical-core v1.0.6
+   Compiling sized-chunks v0.6.5
+   Compiling rand_xoshiro v0.6.0
+   Compiling hashbrown v0.12.3
+   Compiling lexical v7.0.5
+   Compiling thiserror v2.0.20
+   Compiling writeable v0.6.4
+   Compiling itoa v1.0.18
+   Compiling rayon-core v1.13.0
+   Compiling litemap v0.8.3
+   Compiling mown v0.2.2
+   Compiling pem-rfc7468 v0.3.1
+   Compiling chrono v0.4.45
+   Compiling ordered-float v3.9.2
+   Compiling abnf-core v0.5.0
+   Compiling const-oid v0.7.1
+   Compiling icu_properties_data v2.3.0
+   Compiling strsim v0.11.1
+   Compiling icu_normalizer_data v2.3.0
+   Compiling abnf v0.13.0
+   Compiling utf8_iter v1.0.4
+   Compiling ident_case v1.0.1
+   Compiling rustversion v1.0.23
+   Compiling semver v1.0.28
+   Compiling csv-core v0.1.13
+   Compiling shlex v2.0.1
+   Compiling utf8parse v0.2.2
+   Compiling ryu v1.0.23
+   Compiling find-msvc-tools v0.1.10
+   Compiling anstyle-parse v1.0.0
+   Compiling addchain v0.2.1
+   Compiling rustc_version v0.4.1
+   Compiling csv v1.4.0
+   Compiling data-encoding v2.11.1
+   Compiling colorchoice v1.0.5
+   Compiling cc v1.4.2
+   Compiling anstyle-query v1.1.5
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling anstyle v1.0.14
+   Compiling getrandom v0.4.3
+   Compiling num-bigint-dig v0.8.6
+   Compiling combination v0.1.5
+   Compiling paste v1.0.15
+   Compiling indexmap v2.14.0
+   Compiling curve25519-dalek v4.1.3
+   Compiling anstream v1.0.0
+   Compiling num-iter v0.1.46
+   Compiling ssi-contexts v0.1.10
+   Compiling unicode-xid v0.2.6
+   Compiling clap_lex v1.1.0
+   Compiling virtue v0.0.18
+   Compiling bytemuck v1.25.2
+   Compiling halo2curves v0.9.0 (<repo>/vendor/Nova-T256/vendor/halo2curves)
+   Compiling heck v0.5.0
+   Compiling const-str v0.4.3
+   Compiling rayon v1.12.0
+   Compiling keccak v0.1.6
+   Compiling clap_builder v4.6.6
+   Compiling atomic v0.6.1
+   Compiling unsigned-varint v0.7.2
+   Compiling plotters-backend v0.3.7
+   Compiling base45 v3.2.0
+   Compiling crc32fast v1.5.0
+   Compiling num-conv v0.2.2
+   Compiling unty v0.0.4
+   Compiling base-x v0.2.11
+   Compiling time-core v0.1.9
+   Compiling percent-encoding v2.3.2
+   Compiling anyhow v1.0.104
+   Compiling regex-syntax v0.8.11
+   Compiling plotters-svg v0.3.7
+   Compiling form_urlencoded v1.2.2
+   Compiling bincode_derive v2.0.1
+   Compiling time-macros v0.2.32
+   Compiling uuid v1.26.1
+   Compiling generic-array v1.4.5
+   Compiling itertools v0.10.5
+   Compiling itertools v0.14.0
+   Compiling tracing-core v0.1.36
+   Compiling simd-adler32 v0.3.10
+   Compiling base64 v0.12.3
+   Compiling cast v0.3.0
+   Compiling tom-jerry-gpu v0.1.0 (<repo>/crates/tom-jerry-gpu)
+   Compiling same-file v1.0.6
+   Compiling powerfmt v0.2.0
+   Compiling deranged v0.5.8
+   Compiling adler2 v2.0.1
+   Compiling heck v0.4.1
+   Compiling walkdir v2.5.0
+   Compiling synstructure v0.12.6
+   Compiling miniz_oxide v0.8.9
+   Compiling plotters v0.3.7
+   Compiling darling_core v0.23.0
+   Compiling serde_bytes v0.11.19
+   Compiling rusticata-macros v4.1.0
+   Compiling synstructure v0.14.0
+   Compiling regex-automata v0.4.18
+   Compiling is-terminal v0.4.17
+   Compiling strum v0.24.1
+   Compiling anes v0.1.6
+   Compiling oorandom v11.1.5
+   Compiling base64 v0.13.1
+   Compiling hex-literal v0.3.4
+   Compiling separator v0.4.1
+   Compiling bs58 v0.5.1
+   Compiling flate2 v1.1.9
+   Compiling criterion-plot v0.5.0
+   Compiling time v0.3.55
+   Compiling plonky2_maybe_rayon v1.0.0
+   Compiling zeroize_derive v1.5.0
+   Compiling zerocopy-derive v0.8.56
+   Compiling thiserror-impl v1.0.69
+   Compiling ff_derive v0.13.1
+   Compiling der_derive v0.7.3
+   Compiling locspan-derive v0.6.0
+   Compiling enum-ordinalize v3.1.15
+   Compiling pin-project-internal v1.1.13
+   Compiling match-lookup v0.1.3
+   Compiling curve25519-dalek-derive v0.1.1
+   Compiling halo2derive v0.2.0 (<repo>/vendor/Nova-T256/vendor/halo2curves/derive)
+   Compiling num-derive v0.3.3
+   Compiling serde_derive v1.0.229
+   Compiling enum-ordinalize-derive v4.4.2
+   Compiling zerofrom-derive v0.1.8
+   Compiling zeroize v1.9.0
+   Compiling educe v0.4.23
+   Compiling yoke-derive v0.8.3
+   Compiling displaydoc v0.2.7
+   Compiling enum-ordinalize v4.4.2
+   Compiling educe v0.5.11
+   Compiling futures-macro v0.3.34
+   Compiling der v0.7.10
+   Compiling zerovec-derive v0.11.6
+   Compiling ff v0.13.1
+   Compiling async-trait v0.1.92
+   Compiling group v0.13.0
+   Compiling pct-str v2.0.0
+   Compiling crypto-bigint v0.5.5
+   Compiling block-buffer v0.9.0
+   Compiling digest v0.9.0
+   Compiling crypto-bigint v0.3.2
+   Compiling signature v2.2.0
+   Compiling hmac v0.12.1
+   Compiling zerofrom v0.1.8
+   Compiling futures-util v0.3.34
+   Compiling yoke v0.8.3
+   Compiling hkdf v0.12.4
+   Compiling rfc6979 v0.4.0
+   Compiling sha2 v0.9.9
+   Compiling pin-project v1.1.13
+   Compiling thiserror-impl v2.0.20
+   Compiling ripemd160 v0.9.1
+   Compiling darling_macro v0.23.0
+   Compiling zerotrie v0.2.5
+   Compiling inout v0.1.4
+   Compiling universal-hash v0.5.1
+   Compiling bs58 v0.4.0
+   Compiling zerovec v0.11.8
+   Compiling der v0.5.1
+   Compiling cipher v0.4.4
+   Compiling darling v0.23.0
+   Compiling spki v0.7.3
+   Compiling ssi-multicodec v0.2.0
+   Compiling data-encoding-macro-internal v0.1.19
+   Compiling serde_with_macros v3.21.0
+   Compiling pkcs8 v0.10.2
+   Compiling polyval v0.6.2
+   Compiling ed25519 v2.2.3
+   Compiling pairing v0.23.0
+   Compiling base256emoji v1.0.2
+   Compiling data-encoding-macro v0.1.21
+   Compiling clap_derive v4.6.4
+   Compiling tinystr v0.8.4
+   Compiling potential_utf v0.1.6
+   Compiling icu_collections v2.3.0
+   Compiling multibase v0.9.3
+   Compiling icu_locale_core v2.3.0
+   Compiling ghash v0.5.1
+   Compiling aes v0.8.4
+   Compiling spki v0.5.4
+   Compiling ctr v0.9.2
+   Compiling sha3 v0.10.9
+   Compiling sha1 v0.10.7
+   Compiling aead v0.5.2
+   Compiling pkcs8 v0.8.0
+   Compiling asn1-rs-derive v0.4.0
+   Compiling asn1-rs-impl v0.1.0
+   Compiling serde_with v3.21.0
+   Compiling tracing-attributes v0.1.31
+   Compiling pkcs1 v0.3.3
+   Compiling aes-gcm v0.10.3
+   Compiling x509-cert v0.2.5
+   Compiling async-signature v0.3.0
+   Compiling ed25519-dalek v2.2.0
+   Compiling clap-stdin v0.2.2
+   Compiling regex v1.13.1
+   Compiling isomdl-macros v0.1.0
+   Compiling strum_macros v0.24.3
+   Compiling asn1-rs v0.5.2
+   Compiling btree-range-map v0.7.2
+   Compiling json-number v0.4.10
+   Compiling smallstr v0.3.1
+   Compiling locspan v0.8.2
+   Compiling serdect v0.2.0
+   Compiling hex v0.4.3
+   Compiling icu_provider v2.3.1
+   Compiling serde_jcs v0.1.0
+   Compiling json-syntax v0.12.5
+   Compiling sec1 v0.7.3
+   Compiling serde_arrays v0.2.0
+   Compiling uint v0.9.5
+   Compiling ssi-core v0.2.3
+   Compiling clap v4.6.6
+   Compiling bincode v2.0.1
+   Compiling icu_properties v2.3.0
+   Compiling icu_normalizer v2.3.0
+   Compiling tracing v0.1.44
+   Compiling primitive-types v0.9.1
+   Compiling tinytemplate v1.2.1
+   Compiling elliptic-curve v0.13.8
+   Compiling futures-executor v0.3.34
+   Compiling futures v0.3.34
+   Compiling half v2.7.1
+   Compiling ecdsa v0.16.9
+   Compiling primeorder v0.13.6
+   Compiling keccak-hash v0.7.0
+   Compiling ciborium-ll v0.2.2
+   Compiling ppv-lite86 v0.2.21
+   Compiling idna_adapter v1.2.2
+   Compiling ciborium v0.2.2
+   Compiling hashbrown v0.13.2
+   Compiling idna v1.1.0
+   Compiling k256 v0.13.4
+   Compiling p256 v0.13.2
+   Compiling p384 v0.13.1
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.7
+   Compiling url v2.5.8
+   Compiling static-regular-grammar v2.0.2
+   Compiling coset v0.3.8
+   Compiling criterion v0.5.1
+   Compiling rsa v0.6.1
+   Compiling num-rational v0.4.2
+   Compiling simple_asn1 v0.5.4
+   Compiling iref-core v3.2.2
+   Compiling langtag v0.4.0
+   Compiling cbor-diag v0.1.12
+   Compiling iref v3.2.2
+   Compiling static-iref v3.0.0
+   Compiling linked-data-derive v0.1.0
+   Compiling rdf-types v0.22.5
+   Compiling xsd-types v0.9.6
+   Compiling ssi-crypto v0.2.1
+   Compiling json-ld-syntax v0.21.4
+   Compiling linked-data v0.1.2
+   Compiling json-ld-core v0.21.4
+   Compiling ssi-rdf v0.1.1
+   Compiling ssi-eip712 v0.1.1
+   Compiling json-ld-context-processing v0.21.4
+   Compiling json-ld-serialization v0.21.4
+   Compiling json-ld-expansion v0.21.4
+   Compiling json-ld-compaction v0.21.4
+   Compiling json-ld v0.21.4
+   Compiling ssi-json-ld v0.3.3
+   Compiling ssi-claims-core v0.1.3
+   Compiling ssi-jwk v0.2.1
+   Compiling isomdl v0.2.0
+   Compiling nova-snark v0.75.0 (<repo>/vendor/Nova-T256)
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 2m 54s
+     Running benches/auth_dict_custom.rs (target/release/deps/auth_dict_custom-aa9b4836d1cd4726)
+Tom/Jerry-384 (custom)
+Prover execution: CUDA device 0, 24 CPU workers; setup, holder and client operations remain on CPU
+Benchmarking auth-dict-384/custom/gpu/server/d16-n256/write
+Benchmarking auth-dict-384/custom/gpu/server/d16-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/server/d16-n256/write: Collecting 100 samples in estimated 12.510 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d16-n256/write: Analyzing
+auth-dict-384/custom/gpu/server/d16-n256/write
+                        time:   [57.248 ms 57.268 ms 57.289 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+
+
+CATD (custom Poseidon/ECDSA credential): depth 16, capacity 65535 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=11639, auxiliary variables=11611, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                           40537        51350        10375        65536
+  nova augmentation               10813        10813        10375             
+  room under the 2^16 domain: 14175, over the 2^15 domain by: 18593
+
+artifact sizes                        raw         zlib
+  head proof                      16648        15867
+  lookup proof (present)           1428         1107
+
+Benchmarking auth-dict-384/custom/gpu/holder/d16/write_request
+Benchmarking auth-dict-384/custom/gpu/holder/d16/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/holder/d16/write_request: Collecting 100 samples in estimated 7.5408 s (10k iterations)
+Benchmarking auth-dict-384/custom/gpu/holder/d16/write_request: Analyzing
+auth-dict-384/custom/gpu/holder/d16/write_request
+                        time:   [746.13 µs 746.25 µs 746.38 µs]
+Found 12 outliers among 100 measurements (12.00%)
+  6 (6.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking auth-dict-384/custom/gpu/server/d16/publish_checkpoint
+Benchmarking auth-dict-384/custom/gpu/server/d16/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/gpu/server/d16/publish_checkpoint: Collecting 100 samples in estimated 159.90 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d16/publish_checkpoint: Analyzing
+auth-dict-384/custom/gpu/server/d16/publish_checkpoint
+                        time:   [776.90 ms 779.19 ms 781.55 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+
+CPU verified checkpoint covering 519 writes
+Benchmarking auth-dict-384/custom/gpu/client/d16/verify_head
+Benchmarking auth-dict-384/custom/gpu/client/d16/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/client/d16/verify_head: Collecting 100 samples in estimated 25.936 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/client/d16/verify_head: Analyzing
+auth-dict-384/custom/gpu/client/d16/verify_head
+                        time:   [129.20 ms 130.41 ms 131.63 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+Benchmarking auth-dict-384/custom/gpu/client/d16/lookup_verify
+Benchmarking auth-dict-384/custom/gpu/client/d16/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/client/d16/lookup_verify: Collecting 100 samples in estimated 5.9645 s (10k iterations)
+Benchmarking auth-dict-384/custom/gpu/client/d16/lookup_verify: Analyzing
+auth-dict-384/custom/gpu/client/d16/lookup_verify
+                        time:   [589.33 µs 589.42 µs 589.51 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+
+Benchmarking auth-dict-384/custom/gpu/server/d16/deployment
+Benchmarking auth-dict-384/custom/gpu/server/d16/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/gpu/server/d16/deployment: Collecting 100 samples in estimated 603.11 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d16/deployment: Analyzing
+auth-dict-384/custom/gpu/server/d16/deployment
+                        time:   [3.0289 s 3.0316 s 3.0343 s]
+

@@ -1,0 +1,34 @@
+P-384 reader baseline; backend: CPU; run: 20261207T085856Z
+rustc 1.97.0 (2d8144b78 2026-07-07)
+9a23237096292a826ca26e668d55d6c692ccab730fb273c03a54d54b8191f332  benches/reader_baseline.rs
+cargo bench --offline --locked --bench reader_baseline -- --noplot
+   Compiling halo2curves v0.9.0 (<repo>/vendor/Nova-T256/vendor/halo2curves)
+   Compiling nova-snark v0.75.0 (<repo>/vendor/Nova-T256)
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 23.98s
+     Running benches/reader_baseline.rs (target/release/deps/reader_baseline-ecd62f08b3214504)
+Gnuplot not found, using plotters backend
+P-384 reader baseline: depth 32, 256 entries, SHA-256 item digest, ES384 issuerAuth
+Benchmarking reader-baseline-384/d32-n256/opening_only
+Benchmarking reader-baseline-384/d32-n256/opening_only: Warming up for 3.0000 s
+Benchmarking reader-baseline-384/d32-n256/opening_only: Collecting 100 samples in estimated 5.2053 s (10k iterations)
+Benchmarking reader-baseline-384/d32-n256/opening_only: Analyzing
+reader-baseline-384/d32-n256/opening_only
+                        time:   [505.38 µs 506.57 µs 507.78 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low severe
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+Benchmarking reader-baseline-384/d32-n256/direct_verification
+Benchmarking reader-baseline-384/d32-n256/direct_verification: Warming up for 3.0000 s
+
+Warning: Unable to complete 100 samples in 5.0s. You may wish to increase target time to 8.5s, enable flat sampling, or reduce sample count to 50.
+Benchmarking reader-baseline-384/d32-n256/direct_verification: Collecting 100 samples in estimated 8.5034 s (5050 iterations)
+Benchmarking reader-baseline-384/d32-n256/direct_verification: Analyzing
+reader-baseline-384/d32-n256/direct_verification
+                        time:   [1.6532 ms 1.6564 ms 1.6596 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low severe
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+

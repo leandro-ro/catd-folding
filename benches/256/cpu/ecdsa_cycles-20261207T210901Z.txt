@@ -1,0 +1,60 @@
+Cycle: Tom/Jerry-256; backend: cpu; run: 20261207T210901Z
+rustc 1.97.0 (2d8144b78 2026-07-07)
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 11.15s
+     Running benches/ecdsa_cycles.rs (target/release/deps/ecdsa_cycles-ad3557d8171dbb94)
+Gnuplot not found, using plotters backend
+ecdsa-cycles/tom-jerry/baseline/counter: step constraints=1, augmented constraints=10718/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/tom-jerry/baseline/fold/counter
+Benchmarking ecdsa-cycles/tom-jerry/baseline/fold/counter: Warming up for 1.0000 ms
+
+Warning: Unable to complete 100 samples in 4.1s. You may wish to increase target time to 4.6s, or reduce sample count to 80.
+Benchmarking ecdsa-cycles/tom-jerry/baseline/fold/counter: Collecting 100 samples in estimated 4.5545 s (100 iterations)
+Benchmarking ecdsa-cycles/tom-jerry/baseline/fold/counter: Analyzing
+ecdsa-cycles/tom-jerry/baseline/fold/counter
+                        time:   [22.496 ms 22.609 ms 22.724 ms]
+                        change: [-42.100% -41.480% -40.890%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+ecdsa-cycles/tom-jerry/native/ecdsa: step constraints=7153, augmented constraints=17870/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/tom-jerry/native/fold/ecdsa
+Benchmarking ecdsa-cycles/tom-jerry/native/fold/ecdsa: Warming up for 1.0000 ms
+
+Warning: Unable to complete 100 samples in 4.8s. You may wish to increase target time to 6.0s, or reduce sample count to 70.
+Benchmarking ecdsa-cycles/tom-jerry/native/fold/ecdsa: Collecting 100 samples in estimated 5.9843 s (100 iterations)
+Benchmarking ecdsa-cycles/tom-jerry/native/fold/ecdsa: Analyzing
+ecdsa-cycles/tom-jerry/native/fold/ecdsa
+                        time:   [28.083 ms 28.213 ms 28.344 ms]
+                        change: [+2.0527% +2.6663% +3.2924%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+
+ecdsa-cycles/tom-jerry/emulated/ecdsa: step constraints=3302896, augmented constraints=3313613/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/tom-jerry/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/tom-jerry/emulated/fold/ecdsa: Warming up for 1.0000 ms
+
+Warning: Unable to complete 100 samples in 60.0s. You may wish to increase target time to 141.6s, or reduce sample count to 40.
+Benchmarking ecdsa-cycles/tom-jerry/emulated/fold/ecdsa: Collecting 100 samples in estimated 141.60 s (100 iterations)
+Benchmarking ecdsa-cycles/tom-jerry/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/tom-jerry/emulated/fold/ecdsa
+                        time:   [336.16 ms 337.38 ms 338.65 ms]
+                        change: [+0.3131% +0.8198% +1.3303%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+ecdsa-cycles/pallas-vesta/emulated/ecdsa: step constraints=3302896, augmented constraints=3312714/10349 (primary/secondary)
+Benchmarking ecdsa-cycles/pallas-vesta/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/pallas-vesta/emulated/fold/ecdsa: Warming up for 1.0000 ms
+
+Warning: Unable to complete 100 samples in 58.3s. You may wish to increase target time to 121.0s, or reduce sample count to 40.
+Benchmarking ecdsa-cycles/pallas-vesta/emulated/fold/ecdsa: Collecting 100 samples in estimated 120.97 s (100 iterations)
+Benchmarking ecdsa-cycles/pallas-vesta/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/pallas-vesta/emulated/fold/ecdsa
+                        time:   [337.70 ms 338.51 ms 339.32 ms]
+                        change: [-0.4781% -0.1546% +0.1946%] (p = 0.38 > 0.05)
+                        No change in performance detected.
+

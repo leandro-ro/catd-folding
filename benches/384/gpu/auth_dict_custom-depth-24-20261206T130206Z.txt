@@ -1,0 +1,94 @@
+Cycle: Tom/Jerry-384; backend: gpu; run: 20261206T130206Z
+rustc 1.94.1 (e408947bf 2026-03-25)
+CUDA logical device 0
+Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196
+NVML metadata unavailable. Loaded NVIDIA module and selected GPU follow.
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026
+GCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+Model: 		 NVIDIA L40S
+Video BIOS: 	 95.02.66.00.02
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+GPU Firmware: 	 580.178.04
+GPU Excluded:	 No
+    Finished `bench` profile [optimized] target(s) in 0.18s
+     Running benches/auth_dict_custom.rs (target/release/deps/auth_dict_custom-aa9b4836d1cd4726)
+Tom/Jerry-384 (custom)
+Prover execution: CUDA device 0, 24 CPU workers; setup, holder and client operations remain on CPU
+Benchmarking auth-dict-384/custom/gpu/server/d24-n256/write
+Benchmarking auth-dict-384/custom/gpu/server/d24-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/server/d24-n256/write: Collecting 100 samples in estimated 13.274 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d24-n256/write: Analyzing
+auth-dict-384/custom/gpu/server/d24-n256/write
+                        time:   [61.071 ms 61.125 ms 61.183 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+
+CATD (custom Poseidon/ECDSA credential): depth 24, capacity 16777215 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=11639, auxiliary variables=11611, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                           45225        56038        10375        65536
+  nova augmentation               10813        10813        10375             
+  room under the 2^16 domain: 9463, over the 2^15 domain by: 23305
+
+artifact sizes                        raw         zlib
+  head proof                      16648        15863
+  lookup proof (present)           2004         1309
+
+Benchmarking auth-dict-384/custom/gpu/holder/d24/write_request
+Benchmarking auth-dict-384/custom/gpu/holder/d24/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/holder/d24/write_request: Collecting 100 samples in estimated 7.5405 s (10k iterations)
+Benchmarking auth-dict-384/custom/gpu/holder/d24/write_request: Analyzing
+auth-dict-384/custom/gpu/holder/d24/write_request
+                        time:   [747.09 µs 747.21 µs 747.32 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking auth-dict-384/custom/gpu/server/d24/publish_checkpoint
+Benchmarking auth-dict-384/custom/gpu/server/d24/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/gpu/server/d24/publish_checkpoint: Collecting 100 samples in estimated 151.00 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d24/publish_checkpoint: Analyzing
+auth-dict-384/custom/gpu/server/d24/publish_checkpoint
+                        time:   [776.02 ms 777.97 ms 779.95 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+
+CPU verified checkpoint covering 519 writes
+Benchmarking auth-dict-384/custom/gpu/client/d24/verify_head
+Benchmarking auth-dict-384/custom/gpu/client/d24/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/client/d24/verify_head: Collecting 100 samples in estimated 25.595 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/client/d24/verify_head: Analyzing
+auth-dict-384/custom/gpu/client/d24/verify_head
+                        time:   [126.56 ms 127.77 ms 129.11 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking auth-dict-384/custom/gpu/client/d24/lookup_verify
+Benchmarking auth-dict-384/custom/gpu/client/d24/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/gpu/client/d24/lookup_verify: Collecting 100 samples in estimated 8.3189 s (10k iterations)
+Benchmarking auth-dict-384/custom/gpu/client/d24/lookup_verify: Analyzing
+auth-dict-384/custom/gpu/client/d24/lookup_verify
+                        time:   [823.39 µs 823.48 µs 823.58 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+
+Benchmarking auth-dict-384/custom/gpu/server/d24/deployment
+Benchmarking auth-dict-384/custom/gpu/server/d24/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/gpu/server/d24/deployment: Collecting 100 samples in estimated 648.11 s (200 iterations)
+Benchmarking auth-dict-384/custom/gpu/server/d24/deployment: Analyzing
+auth-dict-384/custom/gpu/server/d24/deployment
+                        time:   [3.2297 s 3.2329 s 3.2361 s]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+

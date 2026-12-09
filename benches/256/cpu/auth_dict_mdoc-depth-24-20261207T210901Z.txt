@@ -1,0 +1,94 @@
+Cycle: Tom/Jerry-256; backend: cpu; run: 20261207T210901Z
+rustc 1.97.0 (2d8144b78 2026-07-07)
+    Finished `bench` profile [optimized] target(s) in 0.14s
+     Running benches/auth_dict_mdoc.rs (target/release/deps/auth_dict_mdoc-06c448b99070fb93)
+Gnuplot not found, using plotters backend
+minimal mdoc: one 32-byte identifier, 16-byte salt, SHA-256 item digest, P-256 device key and ES256 issuerAuth
+minimal mdoc: issuerSignedItemBytes=119, MSO=351, Sig_structure=376, issuerAuth=431 bytes; compression blocks: item=2 (SHA-256), signature=7 (SHA-256), total=9
+Tom/Jerry-256 (mdoc)
+Prover execution: CPU (Rayon default pool)
+Benchmarking auth-dict/mdoc/server/d24-n256/write
+Benchmarking auth-dict/mdoc/server/d24-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict/mdoc/server/d24-n256/write: Collecting 100 samples in estimated 26.789 s (200 iterations)
+Benchmarking auth-dict/mdoc/server/d24-n256/write: Analyzing
+auth-dict/mdoc/server/d24-n256/write
+                        time:   [133.79 ms 134.70 ms 135.62 ms]
+                        change: [+0.1052% +1.1333% +2.1665%] (p = 0.03 < 0.05)
+                        Change within noise threshold.
+
+
+CATD (minimal mdoc credential): depth 24, capacity 16777215 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=202983, auxiliary variables=202627, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                          234859       247556        10513       262144
+  nova augmentation               12697        12697        10513             
+  room under the 2^18 domain: 14588, over the 2^17 domain by: 116484
+
+artifact sizes                        raw         zlib
+  head proof                      12044        11313
+  lookup proof (present)           1348          877
+
+Benchmarking auth-dict/mdoc/holder/d24/write_request
+Benchmarking auth-dict/mdoc/holder/d24/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict/mdoc/holder/d24/write_request: Collecting 100 samples in estimated 5.3456 s (40k iterations)
+Benchmarking auth-dict/mdoc/holder/d24/write_request: Analyzing
+auth-dict/mdoc/holder/d24/write_request
+                        time:   [132.37 µs 132.42 µs 132.48 µs]
+                        change: [-0.0497% +0.0368% +0.1150%] (p = 0.39 > 0.05)
+                        No change in performance detected.
+Found 14 outliers among 100 measurements (14.00%)
+  2 (2.00%) low severe
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  8 (8.00%) high severe
+
+Benchmarking auth-dict/mdoc/server/d24/publish_checkpoint
+Benchmarking auth-dict/mdoc/server/d24/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict/mdoc/server/d24/publish_checkpoint: Collecting 100 samples in estimated 2005.8 s (200 iterations)
+Benchmarking auth-dict/mdoc/server/d24/publish_checkpoint: Analyzing
+auth-dict/mdoc/server/d24/publish_checkpoint
+                        time:   [10.177 s 10.235 s 10.297 s]
+                        change: [+0.4252% +1.2278% +2.0406%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 13 outliers among 100 measurements (13.00%)
+  7 (7.00%) high mild
+  6 (6.00%) high severe
+
+CPU verified checkpoint covering 487 writes
+Benchmarking auth-dict/mdoc/client/d24/verify_head
+Benchmarking auth-dict/mdoc/client/d24/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict/mdoc/client/d24/verify_head: Collecting 100 samples in estimated 24.336 s (200 iterations)
+Benchmarking auth-dict/mdoc/client/d24/verify_head: Analyzing
+auth-dict/mdoc/client/d24/verify_head
+                        time:   [121.20 ms 121.43 ms 121.65 ms]
+                        change: [+1.3362% +1.6248% +1.9110%] (p = 0.00 < 0.05)
+                        Performance has regressed.
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) low mild
+
+Benchmarking auth-dict/mdoc/client/d24/lookup_verify
+Benchmarking auth-dict/mdoc/client/d24/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict/mdoc/client/d24/lookup_verify: Collecting 100 samples in estimated 5.5952 s (30k iterations)
+Benchmarking auth-dict/mdoc/client/d24/lookup_verify: Analyzing
+auth-dict/mdoc/client/d24/lookup_verify
+                        time:   [184.39 µs 184.43 µs 184.47 µs]
+                        change: [-0.8838% -0.4416% -0.1338%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+Benchmarking auth-dict/mdoc/server/d24/deployment
+Benchmarking auth-dict/mdoc/server/d24/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict/mdoc/server/d24/deployment: Collecting 100 samples in estimated 574.91 s (200 iterations)
+Benchmarking auth-dict/mdoc/server/d24/deployment: Analyzing
+auth-dict/mdoc/server/d24/deployment
+                        time:   [2.8518 s 2.8539 s 2.8564 s]
+                        change: [-0.3486% -0.2121% -0.0773%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+

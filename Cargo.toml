@@ -1,0 +1,65 @@
+[package]
+name = "auth-dict-via-folding"
+version = "0.1.0"
+edition = "2021"
+description = "The Credential-Authorized Transparency Dictionary construction for key transparency, proven with folding"
+rust-version = "1.88.0"
+
+[features]
+default = ["bench-384"]
+# Select the 384-bit workload in the Criterion benchmark binaries.
+bench-384 = []
+gpu = ["nova-snark/gpu"]
+
+[dependencies]
+nova-snark = { path = "vendor/Nova-T256" }
+ff = { version = "0.13.0", features = ["derive"] }
+rand_core = { version = "0.6", default-features = false, features = ["getrandom"] }
+# the `BigNat` gadgets nova-snark exposes take witnesses as `num_bigint::BigInt`
+num-bigint = { version = "0.4.6", features = ["serde", "rand"] }
+generic-array = "1.2.0"
+sha2 = "0.10.7"
+bincode = { version = "2", features = ["serde", "std"] }
+p256 = { version = "0.13", features = ["ecdsa"] }
+p384 = { version = "0.13", features = ["ecdsa"] }
+# Lookup proofs and their witnesses are the per-lookup wire format, so they derive serde.
+serde = { version = "1", features = ["derive"] }
+
+# Match the feature set nova-snark selects, so both resolve to one copy of the crate.
+[target.'cfg(target_arch = "x86_64")'.dependencies]
+halo2curves = { version = "0.9.0", features = ["std", "bits", "derive_serde", "asm"] }
+
+[target.'cfg(not(target_arch = "x86_64"))'.dependencies]
+halo2curves = { version = "0.9.0", features = ["std", "bits", "derive_serde"] }
+
+# nova-snark vendors halo2curves for the Tom/Jerry cycles. Cargo honours
+# `[patch.crates-io]` only from the crate being built, never from a dependency, so the patch
+# nova-snark declares has to be repeated here. Without it `halo2curves` resolves to the
+# crates.io package, which lacks `jerry256`, and nova-snark fails to compile.
+[patch.crates-io]
+halo2curves = { path = "vendor/Nova-T256/vendor/halo2curves" }
+
+[dev-dependencies]
+cbor-diag = "0.1.12"
+ciborium = "=0.2.2"
+criterion = { version = "0.5", features = ["html_reports"] }
+flate2 = "1.0.35"
+isomdl = "=0.2.0"
+coset = "0.3"
+time = { version = "0.3", features = ["formatting", "macros"] }
+
+[[bench]]
+name = "ecdsa_cycles"
+harness = false
+
+[[bench]]
+name = "auth_dict_custom"
+harness = false
+
+[[bench]]
+name = "auth_dict_mdoc"
+harness = false
+
+[[bench]]
+name = "reader_baseline"
+harness = false

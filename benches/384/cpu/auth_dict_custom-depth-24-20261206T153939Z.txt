@@ -1,0 +1,88 @@
+Cycle: Tom/Jerry-384; backend: cpu; run: 20261206T153939Z
+rustc 1.97.0 (2d8144b78 2026-07-07)
+    Finished `bench` profile [optimized] target(s) in 0.14s
+     Running benches/auth_dict_custom.rs (target/release/deps/auth_dict_custom-82920c4d43862f1b)
+Gnuplot not found, using plotters backend
+Tom/Jerry-384 (custom)
+Prover execution: CPU (Rayon default pool)
+Benchmarking auth-dict-384/custom/server/d24-n256/write
+Benchmarking auth-dict-384/custom/server/d24-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/server/d24-n256/write: Collecting 100 samples in estimated 29.258 s (200 iterations)
+Benchmarking auth-dict-384/custom/server/d24-n256/write: Analyzing
+auth-dict-384/custom/server/d24-n256/write
+                        time:   [145.36 ms 145.70 ms 146.04 ms]
+                        change: [-0.3185% -0.0084% +0.3239%] (p = 0.96 > 0.05)
+                        No change in performance detected.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+
+CATD (custom Poseidon/ECDSA credential): depth 24, capacity 16777215 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=11639, auxiliary variables=11611, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                           45225        56038        10375        65536
+  nova augmentation               10813        10813        10375             
+  room under the 2^16 domain: 9463, over the 2^15 domain by: 23305
+
+artifact sizes                        raw         zlib
+  head proof                      16648        15862
+  lookup proof (present)           2004         1265
+
+Benchmarking auth-dict-384/custom/holder/d24/write_request
+Benchmarking auth-dict-384/custom/holder/d24/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/holder/d24/write_request: Collecting 100 samples in estimated 5.5630 s (15k iterations)
+Benchmarking auth-dict-384/custom/holder/d24/write_request: Analyzing
+auth-dict-384/custom/holder/d24/write_request
+                        time:   [367.06 µs 367.16 µs 367.28 µs]
+                        change: [-0.2623% -0.1916% -0.1095%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+
+Benchmarking auth-dict-384/custom/server/d24/publish_checkpoint
+Benchmarking auth-dict-384/custom/server/d24/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/server/d24/publish_checkpoint: Collecting 100 samples in estimated 1577.6 s (200 iterations)
+Benchmarking auth-dict-384/custom/server/d24/publish_checkpoint: Analyzing
+auth-dict-384/custom/server/d24/publish_checkpoint
+                        time:   [8.0199 s 8.0531 s 8.0873 s]
+                        change: [-0.2935% +0.3313% +0.9090%] (p = 0.26 > 0.05)
+                        No change in performance detected.
+
+CPU verified checkpoint covering 487 writes
+Benchmarking auth-dict-384/custom/client/d24/verify_head
+Benchmarking auth-dict-384/custom/client/d24/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/client/d24/verify_head: Collecting 100 samples in estimated 22.367 s (200 iterations)
+Benchmarking auth-dict-384/custom/client/d24/verify_head: Analyzing
+auth-dict-384/custom/client/d24/verify_head
+                        time:   [111.73 ms 112.25 ms 112.80 ms]
+                        change: [-0.2004% +0.4182% +1.0492%] (p = 0.19 > 0.05)
+                        No change in performance detected.
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+
+Benchmarking auth-dict-384/custom/client/d24/lookup_verify
+Benchmarking auth-dict-384/custom/client/d24/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict-384/custom/client/d24/lookup_verify: Collecting 100 samples in estimated 6.0999 s (15k iterations)
+Benchmarking auth-dict-384/custom/client/d24/lookup_verify: Analyzing
+auth-dict-384/custom/client/d24/lookup_verify
+                        time:   [402.45 µs 402.61 µs 402.79 µs]
+                        change: [-0.3013% -0.0645% +0.0997%] (p = 0.64 > 0.05)
+                        No change in performance detected.
+Found 8 outliers among 100 measurements (8.00%)
+  8 (8.00%) high severe
+
+Benchmarking auth-dict-384/custom/server/d24/deployment
+Benchmarking auth-dict-384/custom/server/d24/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict-384/custom/server/d24/deployment: Collecting 100 samples in estimated 431.95 s (200 iterations)
+Benchmarking auth-dict-384/custom/server/d24/deployment: Analyzing
+auth-dict-384/custom/server/d24/deployment
+                        time:   [2.1281 s 2.1293 s 2.1305 s]
+                        change: [-0.2398% -0.1430% -0.0528%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+

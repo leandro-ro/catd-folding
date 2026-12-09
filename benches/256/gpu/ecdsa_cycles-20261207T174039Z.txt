@@ -1,0 +1,58 @@
+Cycle: Tom/Jerry-256; backend: gpu; run: 20261207T174039Z
+rustc 1.94.1 (e408947bf 2026-03-25)
+CUDA logical device 0
+Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196
+NVML metadata unavailable. Loaded NVIDIA module and selected GPU follow.
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026
+GCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+Model: 		 NVIDIA L40S
+Video BIOS: 	 95.02.66.00.02
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+GPU Firmware: 	 580.178.04
+GPU Excluded:	 No
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 6.31s
+     Running benches/ecdsa_cycles.rs (target/release/deps/ecdsa_cycles-21a57e18bd7ca66c)
+ecdsa-cycles/tom-jerry/baseline/counter: step constraints=1, augmented constraints=10718/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/baseline/fold/counter
+Benchmarking ecdsa-cycles/gpu/tom-jerry/baseline/fold/counter: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry/baseline/fold/counter: Collecting 100 samples in estimated 17.231 s (300 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/baseline/fold/counter: Analyzing
+ecdsa-cycles/gpu/tom-jerry/baseline/fold/counter
+                        time:   [12.283 ms 12.326 ms 12.369 ms]
+
+ecdsa-cycles/tom-jerry/native/ecdsa: step constraints=7153, augmented constraints=17870/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/native/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/tom-jerry/native/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry/native/fold/ecdsa: Collecting 100 samples in estimated 13.013 s (200 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/native/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/tom-jerry/native/fold/ecdsa
+                        time:   [14.821 ms 14.895 ms 14.989 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+ecdsa-cycles/tom-jerry/emulated/ecdsa: step constraints=3302896, augmented constraints=3313613/10513 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/tom-jerry/emulated/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry/emulated/fold/ecdsa: Collecting 100 samples in estimated 584.00 s (300 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/tom-jerry/emulated/fold/ecdsa
+                        time:   [543.36 ms 544.21 ms 545.07 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+ecdsa-cycles/pallas-vesta/emulated/ecdsa: step constraints=3302896, augmented constraints=3312714/10349 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/pallas-vesta/emulated/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/pallas-vesta/emulated/fold/ecdsa: Collecting 100 samples in estimated 669.68 s (400 iterations)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/pallas-vesta/emulated/fold/ecdsa
+                        time:   [557.53 ms 558.16 ms 558.80 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+

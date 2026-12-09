@@ -1,0 +1,90 @@
+Cycle: Tom/Jerry-256; backend: cpu; run: 20261207T210901Z
+rustc 1.97.0 (2d8144b78 2026-07-07)
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 10.03s
+     Running benches/auth_dict_custom.rs (target/release/deps/auth_dict_custom-adadfd2b983f9e47)
+Gnuplot not found, using plotters backend
+Tom/Jerry-256 (custom)
+Prover execution: CPU (Rayon default pool)
+Benchmarking auth-dict/custom/server/d16-n256/write
+Benchmarking auth-dict/custom/server/d16-n256/write: Warming up for 3.0000 s
+Benchmarking auth-dict/custom/server/d16-n256/write: Collecting 100 samples in estimated 12.454 s (200 iterations)
+Benchmarking auth-dict/custom/server/d16-n256/write: Analyzing
+auth-dict/custom/server/d16-n256/write
+                        time:   [62.163 ms 62.368 ms 62.593 ms]
+                        change: [+0.2798% +0.7381% +1.1890%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+
+CATD (custom Poseidon/ECDSA credential): depth 16, capacity 65535 identifiers, prefilled to 256
+
+constraints
+  credential: constraints=8291, auxiliary variables=8136, inputs=1
+                                   step    augmented    secondary   ipa domain
+  write                           34583        47280        10513        65536
+  nova augmentation               12697        12697        10513             
+  room under the 2^16 domain: 18256, over the 2^15 domain by: 14512
+
+artifact sizes                        raw         zlib
+  head proof                      11416        10723
+  lookup proof (present)            964          765
+
+Benchmarking auth-dict/custom/holder/d16/write_request
+Benchmarking auth-dict/custom/holder/d16/write_request: Warming up for 3.0000 s
+Benchmarking auth-dict/custom/holder/d16/write_request: Collecting 100 samples in estimated 5.1324 s (40k iterations)
+Benchmarking auth-dict/custom/holder/d16/write_request: Analyzing
+auth-dict/custom/holder/d16/write_request
+                        time:   [124.85 µs 125.14 µs 125.44 µs]
+                        change: [-6.3124% -6.0739% -5.8679%] (p = 0.00 < 0.05)
+                        Performance has improved.
+
+Benchmarking auth-dict/custom/server/d16/publish_checkpoint
+Benchmarking auth-dict/custom/server/d16/publish_checkpoint: Warming up for 1.0000 ms
+Benchmarking auth-dict/custom/server/d16/publish_checkpoint: Collecting 100 samples in estimated 584.60 s (200 iterations)
+Benchmarking auth-dict/custom/server/d16/publish_checkpoint: Analyzing
+auth-dict/custom/server/d16/publish_checkpoint
+                        time:   [2.9584 s 2.9718 s 2.9859 s]
+                        change: [+0.6523% +1.4183% +2.1477%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+
+CPU verified checkpoint covering 519 writes
+Benchmarking auth-dict/custom/client/d16/verify_head
+Benchmarking auth-dict/custom/client/d16/verify_head: Warming up for 3.0000 s
+Benchmarking auth-dict/custom/client/d16/verify_head: Collecting 100 samples in estimated 9.5434 s (200 iterations)
+Benchmarking auth-dict/custom/client/d16/verify_head: Analyzing
+auth-dict/custom/client/d16/verify_head
+                        time:   [46.519 ms 46.850 ms 47.217 ms]
+                        change: [-3.0423% -2.1319% -1.0916%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high severe
+
+Benchmarking auth-dict/custom/client/d16/lookup_verify
+Benchmarking auth-dict/custom/client/d16/lookup_verify: Warming up for 3.0000 s
+Benchmarking auth-dict/custom/client/d16/lookup_verify: Collecting 100 samples in estimated 5.4007 s (40k iterations)
+Benchmarking auth-dict/custom/client/d16/lookup_verify: Analyzing
+auth-dict/custom/client/d16/lookup_verify
+                        time:   [132.20 µs 132.25 µs 132.31 µs]
+                        change: [-0.5650% -0.3240% -0.1163%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 12 outliers among 100 measurements (12.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  8 (8.00%) high severe
+
+Benchmarking auth-dict/custom/server/d16/deployment
+Benchmarking auth-dict/custom/server/d16/deployment: Warming up for 1.0000 ms
+Benchmarking auth-dict/custom/server/d16/deployment: Collecting 100 samples in estimated 229.18 s (200 iterations)
+Benchmarking auth-dict/custom/server/d16/deployment: Analyzing
+auth-dict/custom/server/d16/deployment
+                        time:   [1.1395 s 1.1405 s 1.1415 s]
+                        change: [-0.6665% -0.5594% -0.4434%] (p = 0.00 < 0.05)
+                        Change within noise threshold.
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+

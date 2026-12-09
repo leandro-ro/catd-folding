@@ -1,0 +1,67 @@
+Cycle: Tom/Jerry-384; backend: gpu; run: 20261206T130206Z
+rustc 1.94.1 (e408947bf 2026-03-25)
+CUDA logical device 0
+Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196
+NVML metadata unavailable. Loaded NVIDIA module and selected GPU follow.
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026
+GCC version:  gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 
+Model: 		 NVIDIA L40S
+Video BIOS: 	 95.02.66.00.02
+Bus Type: 	 PCIe
+DMA Size: 	 47 bits
+DMA Mask: 	 0x7fffffffffff
+GPU Firmware: 	 580.178.04
+GPU Excluded:	 No
+   Compiling auth-dict-via-folding v0.1.0 (<repo>)
+    Finished `bench` profile [optimized] target(s) in 8.80s
+     Running benches/ecdsa_cycles.rs (target/release/deps/ecdsa_cycles-ebd5a5a3082117c1)
+ecdsa-cycles/tom-jerry-384/baseline/counter: step constraints=1, augmented constraints=9268/10375 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/baseline/fold/counter
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/baseline/fold/counter: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/baseline/fold/counter: Collecting 100 samples in estimated 18.828 s (200 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/baseline/fold/counter: Analyzing
+ecdsa-cycles/gpu/tom-jerry-384/baseline/fold/counter
+                        time:   [22.322 ms 22.517 ms 22.740 ms]
+Found 13 outliers among 100 measurements (13.00%)
+  1 (1.00%) high mild
+  12 (12.00%) high severe
+
+ecdsa-cycles/tom-jerry-384/native/ecdsa: step constraints=10351, augmented constraints=19618/10375 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/native/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/native/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/native/fold/ecdsa: Collecting 100 samples in estimated 24.278 s (200 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/native/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/tom-jerry-384/native/fold/ecdsa
+                        time:   [28.768 ms 28.794 ms 28.821 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+
+ecdsa-cycles/tom-jerry-384/emulated/ecdsa: step constraints=6389648, augmented constraints=6398915/10375 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/emulated/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/emulated/fold/ecdsa: Collecting 100 samples in estimated 2634.8 s (400 iterations)
+Benchmarking ecdsa-cycles/gpu/tom-jerry-384/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/tom-jerry-384/emulated/fold/ecdsa
+                        time:   [1.6347 s 1.6379 s 1.6410 s]
+
+ecdsa-cycles/pallas-vesta-p384/emulated/ecdsa: step constraints=7423820, augmented constraints=7433638/10349 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/emulated/fold/ecdsa
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/emulated/fold/ecdsa: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/emulated/fold/ecdsa: Collecting 100 samples in estimated 1488.8 s (400 iterations)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/emulated/fold/ecdsa: Analyzing
+ecdsa-cycles/gpu/pallas-vesta-p384/emulated/fold/ecdsa
+                        time:   [1.2352 s 1.2366 s 1.2380 s]
+
+ecdsa-cycles/pallas-vesta-p384/baseline/counter: step constraints=1, augmented constraints=9819/10349 (primary/secondary)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/baseline/fold/counter
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/baseline/fold/counter: Warming up for 1.0000 ms
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/baseline/fold/counter: Collecting 100 samples in estimated 12.159 s (200 iterations)
+Benchmarking ecdsa-cycles/gpu/pallas-vesta-p384/baseline/fold/counter: Analyzing
+ecdsa-cycles/gpu/pallas-vesta-p384/baseline/fold/counter
+                        time:   [10.111 ms 10.146 ms 10.190 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  7 (7.00%) high mild
+  4 (4.00%) high severe
+
